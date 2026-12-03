@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товары в наличии</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        #products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .card {
+            width: 220px;
+            padding: 16px;
+            border: 1px solid #333;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+        }
+
+        #message {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Товары в наличии</h1>
+<div id="products"></div>
+<p id="message"></p>
+
+<script src="products.js"></script>
+</body>
+</html>

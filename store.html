@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поиск товаров</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        #list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .card {
+            width: 260px;
+            padding: 16px;
+            border: 1px solid #333;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        #message {
+            margin-top: 16px;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Товары</h1>
+<button id="loadBtn">Загрузить</button>
+<input type="text" id="searchInput" placeholder="Поиск по названию">
+
+<p id="message"></p>
+<div id="list"></div>
+
+<script src="store.js"></script>
+</body>
+</html>
